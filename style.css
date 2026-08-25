@@ -1308,3 +1308,54 @@ footer small {
         padding-bottom: 55px;
     }
 }
+/* ===== เกณฑ์การให้คะแนนแบบประเมิน ===== */
+
+.rating-guide {
+    margin-bottom: 28px;
+    padding: 20px;
+
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+}
+
+.rating-guide h3 {
+    margin-bottom: 14px;
+    color: #0f172a;
+    font-size: 18px;
+}
+
+.rating-guide-list {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+}
+
+.rating-guide-list span {
+    padding: 10px 8px;
+
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+
+    text-align: center;
+    color: #475569;
+    font-size: 14px;
+}
+
+.rating-guide-list strong {
+    color: #dc2626;
+    font-size: 18px;
+}
+
+@media (max-width: 650px) {
+
+    .rating-guide-list {
+        grid-template-columns: 1fr;
+    }
+
+    .rating-guide-list span {
+        text-align: left;
+        padding: 10px 14px;
+    }
+}
