@@ -37,6 +37,24 @@ if (menuToggle && navMenu) {
 
 const riskForm = document.getElementById("riskForm");
 const reportMessage = document.getElementById("reportMessage");
+            const reportType =
+    document.getElementById("reportType");
+
+const reportTypeOther =
+    document.getElementById("reportTypeOther");
+
+reportType.addEventListener("change", () => {
+
+    if (reportType.value === "อื่น") {
+        reportTypeOther.style.display = "block";
+        reportTypeOther.required = true;
+    } else {
+        reportTypeOther.style.display = "none";
+        reportTypeOther.required = false;
+        reportTypeOther.value = "";
+    }
+
+});
 
 if (riskForm) {
     riskForm.addEventListener("submit", async function(event) {
