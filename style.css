@@ -1,0 +1,1310 @@
+/* ==================================================
+   CWK RiskMap - STYLE
+================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, "Noto Sans Thai", sans-serif;
+    background: #ffffff;
+    color: #172033;
+    line-height: 1.7;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+
+/* ==================================================
+   ===== NAVBAR =====
+================================================== */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    min-height: 78px;
+    padding: 10px 6%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(12px);
+
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand img {
+    width: 52px;
+    height: 52px;
+    object-fit: contain;
+}
+
+.brand h2 {
+    font-size: 19px;
+    line-height: 1.2;
+}
+
+.brand p {
+    margin-top: 2px;
+    color: #64748b;
+    font-size: 12px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+nav a {
+    color: #374151;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.2s;
+}
+
+nav a:hover {
+    color: #b91c1c;
+}
+
+.menu-toggle {
+    display: none;
+
+    width: 42px;
+    height: 42px;
+
+    border: 0;
+    border-radius: 10px;
+
+    background: #111827;
+    color: #ffffff;
+
+    font-size: 21px;
+    cursor: pointer;
+}
+
+
+/* ==================================================
+   ===== หน้าแรก / HERO =====
+================================================== */
+
+.hero {
+    min-height: 650px;
+
+    padding: 80px 8%;
+
+    display: grid;
+   grid-template-columns: 0.9fr 1.1fr;
+    align-items: center;
+    gap: 70px;
+
+    background:
+        radial-gradient(
+            circle at 85% 15%,
+            rgba(220, 38, 38, 0.12),
+            transparent 32%
+        ),
+        linear-gradient(
+            135deg,
+            #ffffff,
+            #f8fafc
+        );
+}
+
+.hero-content {
+    max-width: 720px;
+}
+
+.hero-tag {
+    display: inline-block;
+
+    padding: 7px 14px;
+
+    background: #111827;
+    color: #ffffff;
+
+    border-radius: 999px;
+
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.hero h1 {
+    margin-top: 20px;
+
+    font-size: clamp(65px, 9vw, 110px);
+    line-height: 0.88;
+    letter-spacing: -5px;
+}
+
+.hero h1 span {
+    display: block;
+    color: #c51d1d;
+}
+
+.hero h2 {
+    max-width: 650px;
+
+    margin-top: 30px;
+
+    font-size: 29px;
+    line-height: 1.4;
+}
+
+.hero-content > p {
+    max-width: 650px;
+
+    margin-top: 15px;
+
+    color: #64748b;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    margin-top: 28px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 145px;
+
+    padding: 12px 20px;
+
+    border-radius: 12px;
+
+    font-weight: 800;
+
+    transition: 0.2s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.btn-dark {
+    background: #111827;
+    color: #ffffff;
+}
+
+.btn-red {
+    background: #c51d1d;
+    color: #ffffff;
+}
+
+
+/* ===== กล่องโลโก้ ===== */
+
+.school-card {
+    padding: 35px 30px;
+
+    background: #ffffff;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 26px;
+
+    text-align: center;
+
+    box-shadow: 0 20px 55px rgba(15, 23, 42, 0.10);
+}
+
+.school-card img {
+    width: 155px;
+    height: 155px;
+
+    margin: 0 auto;
+
+    object-fit: contain;
+}
+
+.school-card h3 {
+    margin-top: 18px;
+    font-size: 21px;
+}
+
+.school-card p {
+    margin-top: 4px;
+    color: #64748b;
+}
+
+
+/* ==================================================
+   ===== SECTION กลาง =====
+================================================== */
+
+.section {
+    padding: 90px max(6%, calc((100% - 1180px) / 2));
+}
+
+.section-gray {
+    background: #f1f4f7;
+}
+
+.section-title {
+    margin-bottom: 35px;
+}
+
+.section-title > span {
+    color: #c51d1d;
+
+    font-size: 12px;
+    font-weight: 900;
+    letter-spacing: 0.5px;
+}
+
+.section-title h2 {
+    margin-top: 5px;
+
+    font-size: 40px;
+    line-height: 1.3;
+}
+
+.section-title p {
+    margin-top: 5px;
+    color: #64748b;
+}
+
+
+/* ==================================================
+   ===== แผนที่ =====
+================================================== */
+
+.map-card {
+    width: 100%;
+
+    padding: 14px;
+
+    background: #ffffff;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 24px;
+
+    box-shadow: 0 14px 40px rgba(15, 23, 42, 0.07);
+
+    overflow: hidden;
+}
+
+.map-card img {
+    width: 100%;
+    height: auto;
+
+    object-fit: contain;
+
+    border-radius: 15px;
+}
+
+
+/* ===== สัญลักษณ์แผนที่ ===== */
+
+.legend {
+    margin-top: 22px;
+
+    padding: 24px;
+
+    background: #ffffff;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 18px;
+}
+
+.legend h3 {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+.legend-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.legend-item > div {
+    display: flex;
+    flex-direction: column;
+}
+
+.legend-item strong {
+    font-size: 14px;
+}
+
+.legend-item small {
+    margin-top: 1px;
+
+    color: #94a3b8;
+
+    font-size: 11px;
+    line-height: 1.4;
+}
+
+.dot {
+    width: 16px;
+    height: 16px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+}
+
+.dot-green {
+    background: #22c55e;
+}
+
+.dot-yellow {
+    background: #eab308;
+}
+
+.dot-red {
+    background: #ef4444;
+}
+
+.dot-black {
+    background: #111827;
+}
+
+
+/* ==================================================
+   ===== จุดเสี่ยง =====
+================================================== */
+
+.risk-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.risk-card {
+    padding: 26px;
+
+    background: #ffffff;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 20px;
+
+    transition: 0.2s;
+}
+
+.risk-card:hover {
+    transform: translateY(-4px);
+
+    box-shadow: 0 14px 35px rgba(15, 23, 42, 0.08);
+}
+
+.risk-high {
+    border-top: 5px solid #ef4444;
+}
+
+.risk-medium {
+    border-top: 5px solid #eab308;
+}
+
+.risk-watch {
+    border-top: 5px solid #111827;
+}
+
+.risk-icon {
+    width: 55px;
+    height: 55px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #f1f5f9;
+
+    border-radius: 14px;
+
+    font-size: 28px;
+}
+
+.risk-badge {
+    display: inline-block;
+
+    margin-top: 14px;
+    padding: 4px 9px;
+
+    border-radius: 999px;
+
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.badge-red {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.badge-yellow {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.badge-black {
+    background: #e5e7eb;
+    color: #111827;
+}
+
+.risk-card h3 {
+    margin-top: 10px;
+    font-size: 21px;
+}
+
+.risk-card p {
+    margin-top: 7px;
+    color: #64748b;
+}
+
+
+/* ==================================================
+   ===== ฟอร์ม =====
+================================================== */
+
+.form-card {
+    padding: 32px;
+
+    background: #ffffff;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 22px;
+
+    box-shadow: 0 12px 35px rgba(15, 23, 42, 0.05);
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 20px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+
+    margin-bottom: 7px;
+
+    font-weight: 800;
+}
+
+.form-group label small {
+    color: #94a3b8;
+    font-weight: 400;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+
+    padding: 12px 14px;
+
+    background: #ffffff;
+    color: #172033;
+
+    border: 1px solid #d1d5db;
+    border-radius: 11px;
+
+    outline: none;
+
+    transition: 0.2s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #c51d1d;
+
+    box-shadow: 0 0 0 3px rgba(197, 29, 29, 0.10);
+}
+
+textarea {
+    resize: vertical;
+}
+
+.submit-btn {
+    width: 100%;
+
+    padding: 13px 20px;
+
+    border: 0;
+    border-radius: 11px;
+
+    background: #111827;
+    color: #ffffff;
+
+    font-weight: 800;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.submit-btn:hover {
+    background: #c51d1d;
+}
+
+
+/* ===== ข้อความส่งสำเร็จ ===== */
+
+.success-message {
+    display: none;
+
+    margin-top: 15px;
+    padding: 13px;
+
+    background: #dcfce7;
+    color: #166534;
+
+    border-radius: 11px;
+
+    font-weight: 700;
+}
+
+
+/* ==================================================
+   ===== แบบประเมิน =====
+================================================== */
+
+.survey-question {
+    padding: 20px 0;
+
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.survey-question p {
+    margin-bottom: 12px;
+    font-weight: 800;
+}
+
+.rating {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.rating label {
+    width: 46px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #ffffff;
+
+    border: 1px solid #d1d5db;
+    border-radius: 9px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.rating label:hover {
+    border-color: #111827;
+}
+
+.rating input {
+    display: none;
+}
+
+.rating label:has(input:checked) {
+    background: #111827;
+    color: #ffffff;
+
+    border-color: #111827;
+}
+
+
+/* ==================================================
+   ===== ผู้จัดทำ =====
+================================================== */
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.member-card {
+    min-width: 0;
+
+    padding: 25px 15px;
+
+    background: #ffffff;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 20px;
+
+    text-align: center;
+
+    box-shadow: 0 8px 25px rgba(15, 23, 42, 0.05);
+
+    overflow: hidden;
+}
+
+
+/* สำคัญ: ล็อกขนาดรูปผู้จัดทำ */
+
+.member-card img {
+    width: 110px;
+    height: 110px;
+
+    max-width: 110px;
+    max-height: 110px;
+
+    margin: 0 auto 15px;
+
+    object-fit: cover;
+
+    border: 4px solid #f1f5f9;
+    border-radius: 50%;
+}
+
+.member-card h3 {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.member-card p {
+    margin-top: 3px;
+
+    color: #64748b;
+
+    font-size: 13px;
+}
+
+
+/* ==================================================
+   ===== อาจารย์ที่ปรึกษา =====
+================================================== */
+
+.advisor {
+    padding: 65px 20px;
+
+    background: #111827;
+    color: #ffffff;
+
+    text-align: center;
+}
+
+.advisor > span {
+    color: #f87171;
+
+    font-size: 11px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.advisor h2 {
+    margin-top: 7px;
+    font-size: 32px;
+}
+
+.advisor p {
+    margin-top: 5px;
+    color: #9ca3af;
+}
+
+
+/* ==================================================
+   ===== ติดต่อ =====
+================================================== */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.contact-card {
+    padding: 28px;
+
+    background: #ffffff;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 20px;
+}
+
+.contact-card > div {
+    font-size: 30px;
+}
+
+.contact-card h3 {
+    margin-top: 12px;
+    font-size: 18px;
+}
+
+.contact-card p {
+    margin-top: 5px;
+    color: #64748b;
+}
+
+
+/* ==================================================
+   ===== FOOTER =====
+================================================== */
+
+footer {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    padding: 40px 7%;
+
+    background: #090d14;
+    color: #ffffff;
+}
+
+footer img {
+    width: 60px;
+    height: 60px;
+
+    object-fit: contain;
+
+    border-radius: 8px;
+}
+
+footer h3 {
+    font-size: 18px;
+}
+
+footer p {
+    margin-top: 2px;
+
+    color: #9ca3af;
+
+    font-size: 13px;
+}
+
+footer small {
+    color: #64748b;
+}
+
+
+/* ==================================================
+   ===== TABLET =====
+================================================== */
+
+@media (max-width: 950px) {
+
+    nav {
+        display: none;
+
+        position: absolute;
+
+        top: 78px;
+        left: 0;
+        right: 0;
+
+        padding: 20px 6%;
+
+        flex-direction: column;
+        align-items: flex-start;
+
+        background: #ffffff;
+
+        border-bottom: 1px solid #e5e7eb;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .school-card {
+        max-width: 500px;
+        width: 100%;
+    }
+
+    .legend-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* ==================================================
+   ===== MOBILE =====
+================================================== */
+
+@media (max-width: 650px) {
+
+    .navbar {
+        padding: 9px 5%;
+    }
+
+    .brand img {
+        width: 45px;
+        height: 45px;
+    }
+
+    .brand h2 {
+        font-size: 16px;
+    }
+
+    .hero {
+        min-height: auto;
+
+        padding: 60px 6%;
+    }
+
+    .hero h1 {
+        font-size: 62px;
+        letter-spacing: -3px;
+    }
+
+    .hero h2 {
+        font-size: 23px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    .section {
+        padding: 65px 18px;
+    }
+
+    .section-title h2 {
+        font-size: 31px;
+    }
+
+    .legend-grid,
+    .risk-grid,
+    .form-grid,
+    .team-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-card {
+        padding: 22px 17px;
+    }
+
+    .member-card img {
+        width: 100px;
+        height: 100px;
+    }
+
+    footer {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}
+/* ==================================================
+   ===== แผนที่หน้าแรก =====
+================================================== */
+
+.hero-map {
+    width: 100%;
+    overflow: hidden;
+
+    background: #ffffff;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 26px;
+
+    box-shadow: 0 20px 55px rgba(15, 23, 42, 0.10);
+}
+
+.hero-map img {
+    width: 100%;
+    height: auto;
+
+    display: block;
+    object-fit: contain;
+}
+/* ===== ขยายแผนที่หน้าแรก ===== */
+
+.hero-map {
+    width: 100%;
+    max-width: 750px;
+    justify-self: end;
+
+    overflow: hidden;
+
+    background: white;
+    border-radius: 24px;
+
+    box-shadow: 0 20px 55px rgba(15, 23, 42, 0.12);
+}
+
+.hero-map img {
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    object-fit: contain;
+}
+
+/* จอใหญ่ ให้แผนที่เด่นขึ้น */
+@media (min-width: 1200px) {
+
+    .hero {
+        padding-left: 6%;
+        padding-right: 6%;
+        gap: 45px;
+    }
+
+    .hero-map {
+        max-width: 800px;
+    }
+}
+/* ==================================================
+   ===== จุดเสี่ยงที่ Admin อนุมัติ =====
+================================================== */
+
+.approved-title {
+    margin-top: 55px;
+    margin-bottom: 20px;
+}
+
+.approved-title h3 {
+    font-size: 24px;
+}
+
+.approved-title p {
+    color: #64748b;
+}
+
+.approved-reports-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.approved-report-card {
+    padding: 24px;
+
+    background: white;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 18px;
+}
+
+.approved-report-card h3 {
+    margin-top: 10px;
+    font-size: 21px;
+}
+
+.approved-report-card p {
+    margin-top: 6px;
+    color: #64748b;
+}
+
+.approved-type {
+    font-weight: 700;
+}
+
+.approved-badge {
+    display: inline-block;
+
+    padding: 5px 10px;
+
+    border-radius: 999px;
+
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.approved-low {
+    border-top: 5px solid #22c55e;
+}
+
+.approved-medium {
+    border-top: 5px solid #eab308;
+}
+
+.approved-high {
+    border-top: 5px solid #ef4444;
+}
+
+.approved-watch {
+    border-top: 5px solid #111827;
+}
+
+.no-approved-report {
+    color: #64748b;
+}
+
+@media (max-width: 650px) {
+
+    .approved-reports-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+/* ===== อาจารย์ที่ปรึกษา ===== */
+
+.advisor {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.advisor > span {
+    color: #b91c1c;
+    font-weight: 800;
+    font-size: 13px;
+}
+
+.advisor h2 {
+    margin-top: 8px;
+    margin-bottom: 30px;
+    font-size: 30px;
+}
+
+.advisor-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.advisor-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 22px;
+    padding: 25px;
+    box-shadow: 0 12px 35px rgba(15, 23, 42, 0.08);
+}
+
+.advisor-card img {
+    width: 160px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 16px;
+}
+
+.advisor-card h3 {
+    margin: 0 0 6px;
+    font-size: 19px;
+}
+
+.advisor-card p {
+    margin: 0;
+    color: #64748b;
+}
+
+@media (max-width: 650px) {
+    .advisor-grid {
+        grid-template-columns: 1fr;
+    }
+}
+.advisor-card h3 {
+    color: #0f172a !important;
+}
+.advisor-card {
+    text-align: center;
+}
+
+.advisor-card img {
+    display: block;
+    margin: 0 auto 16px;
+}
+/* ===== ลูกเล่นรูปผู้จัดทำ + อาจารย์ ===== */
+
+.member-card img,
+.advisor-card img {
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+    cursor: pointer;
+}
+
+/* เวลาเอาเมาส์ชี้ */
+.member-card img:hover,
+.advisor-card img:hover {
+    transform: scale(1.08) translateY(-5px);
+    box-shadow: 0 14px 30px rgba(15, 23, 42, 0.25);
+}
+
+/* เวลาแตะ/กด */
+.member-card img:active,
+.advisor-card img:active {
+    transform: scale(0.96);
+}
+/* ===== กล่องดูรายละเอียดจุดเสี่ยง ===== */
+
+.risk-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+
+    background: rgba(15, 23, 42, 0.75);
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+}
+
+.risk-modal.show {
+    display: flex;
+}
+
+.risk-modal-box {
+    position: relative;
+
+    width: 100%;
+    max-width: 650px;
+
+    background: #ffffff;
+    border-radius: 24px;
+
+    padding: 24px;
+
+    box-shadow: 0 25px 70px rgba(0, 0, 0, 0.3);
+}
+
+.risk-modal-box img {
+    display: block;
+
+    width: 100%;
+    max-height: 420px;
+
+    object-fit: cover;
+
+    border-radius: 18px;
+    margin-bottom: 20px;
+}
+
+.risk-modal-box h2 {
+    margin-bottom: 10px;
+    color: #0f172a;
+}
+
+.risk-modal-box p {
+    color: #475569;
+    line-height: 1.7;
+}
+
+.risk-modal-close {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+
+    width: 40px;
+    height: 40px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #ffffff;
+    color: #0f172a;
+
+    font-size: 18px;
+    font-weight: 800;
+
+    cursor: pointer;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.18);
+}
+
+.clickable-risk {
+    cursor: pointer;
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.clickable-risk:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 18px 40px rgba(15, 23, 42, 0.15);
+}
+@media (max-width: 650px) {
+    .hero {
+        padding-top: 120px !important;
+    }
+
+    #home {
+        scroll-margin-top: 100px;
+    }
+}
+/* ===== ปรับระยะบนมือถือ ===== */
+@media (max-width: 650px) {
+
+    #map,
+    #risk,
+    #report,
+    #survey,
+    #team {
+        scroll-margin-top: 110px;
+    }
+
+    .section {
+        padding-top: 55px;
+        padding-bottom: 55px;
+    }
+
+    .advisor {
+        padding-top: 55px;
+        padding-bottom: 55px;
+    }
+}

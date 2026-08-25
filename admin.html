@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <link rel="icon" type="image/jpeg" href="images/logo.jpg">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin | CWK RiskMap</title>
+
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+
+    <!-- ========================================
+         HEADER
+    ========================================= -->
+
+    <header class="admin-header">
+
+        <div class="admin-brand">
+
+            <img
+                src="images/logo.jpg"
+                alt="โลโก้โรงเรียน"
+            >
+
+            <div>
+                <h2>CWK RiskMap</h2>
+                <p>Admin Dashboard</p>
+            </div>
+
+        </div>
+
+
+      <div class="admin-header-actions">
+
+    <a href="index.html" class="back-btn">
+        ← กลับหน้าเว็บ
+    </a>
+
+    <button
+        id="logoutButton"
+        class="logout-btn"
+        type="button"
+        style="display: none;"
+    >
+        🚪 ออกจากระบบ
+    </button>
+
+</div>
+
+    </header>
+
+
+    <main class="admin-container">
+
+
+        <!-- ========================================
+             LOGIN
+        ========================================= -->
+
+        <section id="loginSection" class="login-section">
+
+            <div class="login-card">
+
+                <img
+                    src="images/logo.jpg"
+                    alt="โลโก้โรงเรียน"
+                    class="login-logo"
+                >
+
+                <h2>
+                    Admin Login
+                </h2>
+
+                <p>
+                    เข้าสู่ระบบสำหรับผู้ดูแล CWK RiskMap
+                </p>
+
+
+                <form id="loginForm">
+
+                    <div class="login-group">
+
+                        <label for="adminEmail">
+                            อีเมล
+                        </label>
+
+                        <input
+                            type="email"
+                            id="adminEmail"
+                            placeholder="กรอกอีเมล Admin"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="login-group">
+
+                        <label for="adminPassword">
+                            รหัสผ่าน
+                        </label>
+
+                        <input
+                            type="password"
+                            id="adminPassword"
+                            placeholder="กรอกรหัสผ่าน"
+                            required
+                        >
+
+                    </div>
+
+
+                    <button
+                        type="submit"
+                        class="login-btn"
+                    >
+                        🔐 เข้าสู่ระบบ
+                    </button>
+
+
+                    <p
+                        id="loginMessage"
+                        class="login-message"
+                    ></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ========================================
+             DASHBOARD
+        ========================================= -->
+
+        <div
+            id="dashboardSection"
+            style="display: none;"
+        >
+        <div id="newReportAlert" class="new-report-alert" style="display: none;">
+    🔔 มีรายงานจุดเสี่ยงใหม่
+    <span id="newReportCount">0</span>
+    รายการ
+</div>
+
+            <!-- ===== TITLE ===== -->
+
+            <section class="admin-title">
+
+                <span>
+                    ADMIN PANEL
+                </span>
+
+                <h1>
+                    จัดการรายการแจ้งจุดเสี่ยง
+                </h1>
+
+                <p>
+                    ตรวจสอบ อนุมัติ หรือปฏิเสธข้อมูลที่ผู้ใช้งานส่งเข้ามา
+                </p>
+
+            </section>
+
+
+
+            <!-- ===== SUMMARY ===== -->
+
+            <section class="summary-grid">
+
+                <div class="summary-card">
+
+                    <span>
+                        รายการทั้งหมด
+                    </span>
+
+                    <strong id="totalCount">
+                        0
+                    </strong>
+
+                </div>
+
+
+                <div class="summary-card pending">
+
+                    <span>
+                        รอตรวจสอบ
+                    </span>
+
+                    <strong id="pendingCount">
+                        0
+                    </strong>
+
+                </div>
+
+
+                <div class="summary-card approved">
+
+                    <span>
+                        อนุมัติแล้ว
+                    </span>
+
+                    <strong id="approvedCount">
+                        0
+                    </strong>
+
+                </div>
+
+
+                <div class="summary-card rejected">
+
+                    <span>
+                        ปฏิเสธแล้ว
+                    </span>
+
+                    <strong id="rejectedCount">
+                        0
+                    </strong>
+
+                </div>
+                <div class="summary-card resolved">
+
+    <span>
+        แก้ไขแล้ว
+    </span>
+
+    <strong id="resolvedCount">
+        0
+    </strong>
+
+</div>
+            </section>
+
+
+
+            <!-- ===== FILTER ===== -->
+
+            <section class="toolbar">
+
+                <select id="statusFilter">
+
+                    <option value="all">
+                        รายการทั้งหมด
+                    </option>
+
+                    <option value="รอตรวจสอบ">
+                        รอตรวจสอบ
+                    </option>
+
+                    <option value="อนุมัติ">
+                        อนุมัติแล้ว
+                    </option>
+
+                    <option value="ปฏิเสธ">
+                        ปฏิเสธแล้ว
+                    </option>
+                    <option value="แก้ไขแล้ว">
+    แก้ไขแล้ว
+</option>
+
+                </select>
+
+
+                <button id="refreshButton">
+                    🔄 รีเฟรชข้อมูล
+                </button>
+
+            </section>
+
+
+
+            <!-- ===== REPORTS ===== -->
+
+            <section>
+
+                <div
+                    id="loadingMessage"
+                    class="loading"
+                >
+                    กำลังโหลดข้อมูล...
+                </div>
+
+
+                <div
+                    id="reportsContainer"
+                    class="reports-grid"
+                >
+                </div>
+
+            </section>
+
+<!-- ===== ผลแบบประเมิน ===== -->
+
+<section class="survey-results-section">
+
+    <div class="survey-results-title">
+        <span>📊 SURVEY RESULTS</span>
+        <h2>สรุปผลแบบประเมิน</h2>
+        <p>ผลความพึงพอใจจากผู้ใช้งานเว็บไซต์</p>
+    </div>
+
+    <div class="survey-summary-grid">
+
+        <div class="survey-summary-card">
+            <span>จำนวนผู้ตอบ</span>
+            <strong id="surveyTotal">0</strong>
+        </div>
+
+        <div class="survey-summary-card">
+            <span>คะแนนเฉลี่ยรวม</span>
+            <strong id="surveyAverage">0.00</strong>
+        </div>
+
+    </div>
+
+    <div id="surveyQuestionAverages"></div>
+
+    <div class="survey-suggestions">
+        <h3>💬 ข้อเสนอแนะ</h3>
+        <div id="surveySuggestions">
+            ยังไม่มีข้อมูล
+        </div>
+    </div>
+
+</section>
+
+        </div>
+
+    </main>
+
+<!-- ===== กล่องยืนยัน ===== -->
+
+<div id="confirmModal" class="confirm-modal">
+
+    <div class="confirm-modal-box">
+
+        <div id="confirmIcon" class="confirm-icon">
+            ✅
+        </div>
+
+        <h2 id="confirmTitle">
+            ยืนยันการดำเนินการ
+        </h2>
+
+        <p id="confirmText">
+            คุณต้องการดำเนินการรายการนี้หรือไม่?
+        </p>
+
+        <div class="confirm-modal-actions">
+
+            <button
+                id="cancelConfirm"
+                class="confirm-cancel-btn"
+                type="button"
+            >
+                ยกเลิก
+            </button>
+
+            <button
+                id="confirmAction"
+                class="confirm-action-btn"
+                type="button"
+            >
+                ยืนยัน
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+        <!-- ===== กล่องดูรูปจุดเสี่ยงแบบเต็ม ===== -->
+
+<div id="adminImageModal" class="admin-image-modal">
+
+    <div class="admin-image-modal-box">
+
+        <button
+            id="closeAdminImageModal"
+            class="admin-image-close"
+            type="button"
+        >
+            ✕
+        </button>
+
+        <img
+            id="adminImagePreview"
+            src=""
+            alt="รูปจุดเสี่ยง"
+        >
+
+    </div>
+
+</div>
+    <!-- ========================================
+         SUPABASE + ADMIN JS
+    ========================================= -->
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <script src="admin.js"></script>
+
+</body>
+
+</html>

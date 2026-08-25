@@ -1,0 +1,805 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, "Noto Sans Thai", sans-serif;
+    background: #f5f7fb;
+    color: #111827;
+    min-height: 100vh;
+}
+
+/* ===== HEADER ===== */
+
+.admin-header {
+    height: 90px;
+    padding: 0 6%;
+    background: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.admin-brand {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.admin-brand img {
+    width: 58px;
+    height: 58px;
+    object-fit: contain;
+}
+
+.admin-brand h2 {
+    font-size: 22px;
+}
+
+.admin-brand p {
+    margin-top: 3px;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.back-btn {
+    text-decoration: none;
+    color: white;
+    background: #111827;
+    padding: 12px 20px;
+    border-radius: 12px;
+    font-weight: bold;
+}
+
+/* ===== CONTAINER ===== */
+
+.admin-container {
+    width: min(1200px, 92%);
+    margin: 45px auto;
+}
+
+/* ===== TITLE ===== */
+
+.admin-title span {
+    color: #c81e1e;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.admin-title h1 {
+    margin-top: 8px;
+    font-size: 38px;
+}
+
+.admin-title p {
+    margin-top: 8px;
+    color: #64748b;
+}
+
+/* ===== SUMMARY ===== */
+
+.summary-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-top: 32px;
+}
+
+.summary-card {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 18px;
+    padding: 24px;
+
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
+}
+
+.summary-card span {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.summary-card strong {
+    display: block;
+    margin-top: 10px;
+    font-size: 34px;
+}
+
+.summary-card.pending {
+    border-top: 4px solid #f59e0b;
+}
+
+.summary-card.approved {
+    border-top: 4px solid #22c55e;
+}
+
+.summary-card.rejected {
+    border-top: 4px solid #ef4444;
+}
+
+/* ===== TOOLBAR ===== */
+
+.toolbar {
+    margin: 30px 0 20px;
+
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.toolbar select,
+.toolbar button {
+    border: 1px solid #dbe1ea;
+    background: white;
+    padding: 12px 16px;
+    border-radius: 10px;
+    font-size: 15px;
+}
+
+.toolbar button {
+    background: #111827;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.toolbar button:hover {
+    opacity: 0.88;
+}
+
+/* ===== REPORT CARDS ===== */
+
+.reports-grid {
+    display: grid;
+    gap: 18px;
+}
+
+.report-card {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 18px;
+    padding: 24px;
+
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
+}
+
+.report-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.report-card h3 {
+    font-size: 21px;
+}
+
+.report-info {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.report-info p {
+    color: #475569;
+}
+
+.report-info strong {
+    color: #111827;
+}
+
+.report-description {
+    margin-top: 18px;
+    padding: 16px;
+    background: #f8fafc;
+    border-radius: 12px;
+    line-height: 1.6;
+}
+
+/* ===== STATUS ===== */
+
+.status {
+    display: inline-flex;
+    align-items: center;
+    height: fit-content;
+    padding: 7px 12px;
+    border-radius: 100px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.status-pending {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.status-approved {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.status-rejected {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+/* ===== BUTTONS ===== */
+
+.report-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.report-actions button {
+    border: none;
+    border-radius: 10px;
+    padding: 10px 16px;
+    cursor: pointer;
+    font-weight: 700;
+}
+
+.approve-btn {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.reject-btn {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.delete-btn {
+    background: #111827;
+    color: white;
+}
+
+/* ===== LOADING / EMPTY ===== */
+
+.loading,
+.empty-message {
+    background: white;
+    padding: 35px;
+    text-align: center;
+    border-radius: 18px;
+    color: #64748b;
+    border: 1px solid #e5e7eb;
+}
+
+/* ===== MOBILE ===== */
+
+@media (max-width: 800px) {
+
+    .summary-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .report-info {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-title h1 {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 520px) {
+
+    .admin-header {
+        padding: 0 4%;
+    }
+
+    .admin-brand p {
+        display: none;
+    }
+
+    .back-btn {
+        padding: 10px 13px;
+        font-size: 13px;
+    }
+
+    .summary-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .toolbar {
+        flex-direction: column;
+    }
+}
+/* =========================
+   ADMIN LOGIN
+========================= */
+
+.login-section {
+    min-height: 650px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px 20px;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 430px;
+    padding: 38px;
+
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 24px;
+
+    text-align: center;
+
+    box-shadow: 0 20px 60px rgba(15, 23, 42, 0.10);
+}
+
+.login-logo {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    margin: 0 auto 18px;
+}
+
+.login-card h2 {
+    font-size: 28px;
+}
+
+.login-card > p {
+    margin: 6px 0 25px;
+    color: #64748b;
+}
+
+.login-group {
+    margin-bottom: 18px;
+    text-align: left;
+}
+
+.login-group label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: 700;
+}
+
+.login-group input {
+    width: 100%;
+    padding: 13px 14px;
+
+    border: 1px solid #d1d5db;
+    border-radius: 11px;
+
+    outline: none;
+}
+
+.login-group input:focus {
+    border-color: #111827;
+    box-shadow: 0 0 0 3px rgba(17, 24, 39, 0.08);
+}
+
+.login-btn {
+    width: 100%;
+    padding: 13px;
+
+    border: none;
+    border-radius: 11px;
+
+    background: #111827;
+    color: white;
+
+    font-weight: 800;
+    font-size: 15px;
+
+    cursor: pointer;
+}
+
+.login-btn:hover {
+    background: #b91c1c;
+}
+
+.login-message {
+    margin-top: 15px;
+    font-size: 14px;
+}
+/* ==================================================
+   ===== ผลแบบประเมิน =====
+================================================== */
+
+.survey-results-section {
+    margin-top: 40px;
+    padding: 30px;
+
+    background: #ffffff;
+    border-radius: 22px;
+
+    box-shadow: 0 15px 40px rgba(15, 23, 42, 0.08);
+}
+
+.survey-results-title {
+    margin-bottom: 25px;
+}
+
+.survey-results-title span {
+    color: #b91c1c;
+    font-weight: 800;
+    font-size: 13px;
+}
+
+.survey-results-title h2 {
+    margin-top: 6px;
+    font-size: 28px;
+}
+
+.survey-results-title p {
+    margin-top: 5px;
+    color: #64748b;
+}
+
+.survey-summary-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+
+    margin-bottom: 25px;
+}
+
+.survey-summary-card {
+    padding: 22px;
+
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 18px;
+}
+
+.survey-summary-card span {
+    display: block;
+    color: #64748b;
+    margin-bottom: 8px;
+}
+
+.survey-summary-card strong {
+    font-size: 30px;
+}
+
+.survey-suggestions {
+    margin-top: 25px;
+}
+
+.survey-suggestions h3 {
+    margin-bottom: 12px;
+}
+
+@media (max-width: 650px) {
+    .survey-summary-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* ===== คะแนนเฉลี่ยรายข้อ ===== */
+
+.survey-question-list {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 14px;
+    margin-top: 20px;
+}
+
+.survey-question-list > div {
+    padding: 18px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    text-align: center;
+}
+
+.survey-question-list span {
+    display: block;
+    color: #64748b;
+    margin-bottom: 6px;
+}
+
+.survey-question-list strong {
+    font-size: 20px;
+}
+
+@media (max-width: 800px) {
+    .survey-question-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .survey-question-list {
+        grid-template-columns: 1fr;
+    }
+}
+/* ===== ข้อเสนอแนะจากผู้ตอบ ===== */
+
+.survey-suggestion-item {
+    padding: 14px 16px;
+    margin-top: 10px;
+
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+
+    color: #334155;
+    line-height: 1.6;
+}
+/* ===== รูปจุดเสี่ยงในหน้า Admin ===== */
+
+.report-image-wrap {
+    margin-top: 16px;
+    margin-bottom: 18px;
+}
+
+.report-image-wrap img {
+    display: block;
+
+    width: 100%;
+    max-width: 420px;
+    max-height: 300px;
+
+    object-fit: cover;
+
+    border-radius: 16px;
+
+    border: 1px solid #e2e8f0;
+}
+/* ===== กล่องยืนยัน ===== */
+
+.confirm-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+
+    background: rgba(15, 23, 42, 0.65);
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+}
+
+.confirm-modal.show {
+    display: flex;
+}
+
+.confirm-modal-box {
+    width: 100%;
+    max-width: 420px;
+
+    background: #ffffff;
+    border-radius: 24px;
+
+    padding: 30px;
+
+    text-align: center;
+
+    box-shadow: 0 25px 70px rgba(0, 0, 0, 0.25);
+}
+
+.confirm-icon {
+    width: 70px;
+    height: 70px;
+
+    margin: 0 auto 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #dcfce7;
+
+    font-size: 32px;
+}
+
+.confirm-modal-box h2 {
+    margin-bottom: 10px;
+    font-size: 24px;
+    color: #0f172a;
+}
+
+.confirm-modal-box p {
+    color: #64748b;
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+
+.confirm-modal-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.confirm-modal-actions button {
+    padding: 13px 16px;
+
+    border: none;
+    border-radius: 12px;
+
+    font-weight: 800;
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+.confirm-cancel-btn {
+    background: #f1f5f9;
+    color: #334155;
+}
+
+.confirm-cancel-btn:hover {
+    background: #e2e8f0;
+}
+
+.confirm-action-btn {
+    background: #16a34a;
+    color: white;
+}
+
+.confirm-action-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(22, 163, 74, 0.25);
+}
+/* ===== ปุ่มยืนยันลบ ===== */
+
+.confirm-action-btn.danger {
+    background: #dc2626;
+    color: #ffffff;
+}
+
+.confirm-action-btn.danger:hover {
+    background: #b91c1c;
+    box-shadow: 0 8px 20px rgba(220, 38, 38, 0.25);
+}
+/* ===== ปุ่มด้านขวาบน Admin ===== */
+
+.admin-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logout-btn {
+    border: none;
+    padding: 12px 18px;
+    border-radius: 12px;
+
+    background: #dc2626;
+    color: #ffffff;
+
+    font-weight: 700;
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+.logout-btn:hover {
+    background: #b91c1c;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 650px) {
+    .admin-header-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
+/* ===== กล่องดูรูปจุดเสี่ยงแบบเต็ม ===== */
+
+.admin-image-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+
+    background: rgba(15, 23, 42, 0.8);
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+}
+
+.admin-image-modal.show {
+    display: flex;
+}
+
+.admin-image-modal-box {
+    position: relative;
+
+    width: 100%;
+    max-width: 850px;
+
+    background: #ffffff;
+    border-radius: 22px;
+
+    padding: 18px;
+
+    box-shadow: 0 25px 70px rgba(0, 0, 0, 0.35);
+}
+
+.admin-image-modal-box img {
+    display: block;
+
+    width: 100%;
+    max-height: 80vh;
+
+    object-fit: contain;
+
+    border-radius: 16px;
+}
+
+.admin-image-close {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+
+    width: 42px;
+    height: 42px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #ffffff;
+    color: #0f172a;
+
+    font-size: 18px;
+    font-weight: 800;
+
+    cursor: pointer;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* ทำให้รู้ว่ารูปกดได้ */
+.report-image-wrap img {
+    cursor: zoom-in;
+}
+.summary-card.resolved {
+    border-top: 4px solid #6366f1;
+}
+
+.summary-card.resolved strong {
+    color: #4f46e5;
+}
+/* ===== จัด Header Admin บนมือถือ ===== */
+@media (max-width: 650px) {
+
+    .admin-header {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 14px;
+        padding: 16px 20px;
+    }
+
+    .admin-brand {
+        width: 100%;
+    }
+
+    .admin-header-actions {
+        width: 100%;
+        flex-direction: row;
+        gap: 10px;
+    }
+
+    .admin-header-actions .back-btn,
+    .admin-header-actions .logout-btn {
+        flex: 1;
+        text-align: center;
+        padding: 11px 10px;
+        font-size: 14px;
+    }
+}
+@media (max-width: 650px) {
+    .summary-card.resolved {
+        grid-column: 1 / -1;
+    }
+}

@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <link rel="icon" type="image/jpeg" href="images/logo.jpg">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CWK RiskMap | โรงเรียนจุนวิทยาคม</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         NAVBAR
+    ========================== -->
+    <header class="navbar">
+
+        <a href="#home" class="brand">
+            <img src="images/logo.jpg" alt="โลโก้โรงเรียน">
+
+            <div>
+                <h2>CWK RiskMap</h2>
+                <p>โรงเรียนจุนวิทยาคม</p>
+            </div>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle">
+            ☰
+        </button>
+
+        <nav id="navMenu">
+            <a href="#home">หน้าแรก</a>
+            <a href="#map">แผนที่</a>
+            <a href="#risk">จุดเสี่ยง</a>
+            <a href="#report">แจ้งจุดเสี่ยง</a>
+            <a href="#survey">แบบประเมิน</a>
+            <a href="#team">ผู้จัดทำ</a>
+            <a href="#contact">ติดต่อ</a>
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- =========================
+             HERO
+        ========================== -->
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <span class="hero-tag">
+                    SCHOOL SAFETY PROJECT
+                </span>
+
+                <h1>
+                    CWK
+                    <span>RiskMap</span>
+                </h1>
+
+                <h2>
+                    แผนที่จุดเสี่ยงภายในโรงเรียนจุนวิทยาคม
+                </h2>
+
+                <p>
+                    ระบบสำหรับรวบรวม แสดง และแจ้งข้อมูลพื้นที่เสี่ยง
+                    ภายในโรงเรียน เพื่อช่วยให้นักเรียน ครู และบุคลากร
+                    สามารถรับรู้พื้นที่ที่ควรระมัดระวัง
+                    และร่วมกันสร้างสภาพแวดล้อมที่ปลอดภัย
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#map" class="btn btn-dark">
+                        🗺️ ดูแผนที่
+                    </a>
+
+                    <a href="#report" class="btn btn-red">
+                        ⚠️ แจ้งจุดเสี่ยง
+                    </a>
+                </div>
+
+            </div>
+
+<div class="hero-map">
+
+    <img
+        src="images/map.jpg"
+        alt="แผนที่โรงเรียนจุนวิทยาคม"
+    >
+
+</div>
+
+        </section>
+
+
+        <!-- =========================
+             MAP
+        ========================== -->
+        <section class="section" id="map">
+
+            <div class="section-title">
+                <span>01 / MAP</span>
+
+                <h2>
+                    🗺️ แผนที่จุดเสี่ยง
+                </h2>
+
+                <p>
+                    แผนผังพื้นที่ภายในโรงเรียนจุนวิทยาคม
+                </p>
+            </div>
+
+
+            <div class="map-card">
+
+                <img
+                    src="images/map.jpg"
+                    alt="แผนที่โรงเรียนจุนวิทยาคม"
+                >
+
+            </div>
+
+
+            <div class="legend">
+
+                <h3>
+                    ระดับความเสี่ยง
+                </h3>
+
+                <div class="legend-grid">
+
+                    <div class="legend-item">
+                        <span class="dot dot-green"></span>
+                        <div>
+                            <strong>ความเสี่ยงต่ำ</strong>
+                            <small>พื้นที่ที่ควรระมัดระวังทั่วไป</small>
+                        </div>
+                    </div>
+
+                    <div class="legend-item">
+                        <span class="dot dot-yellow"></span>
+                        <div>
+                            <strong>ความเสี่ยงปานกลาง</strong>
+                            <small>ควรเพิ่มความระมัดระวัง</small>
+                        </div>
+                    </div>
+
+                    <div class="legend-item">
+                        <span class="dot dot-red"></span>
+                        <div>
+                            <strong>ความเสี่ยงสูง</strong>
+                            <small>ควรเฝ้าระวังเป็นพิเศษ</small>
+                        </div>
+                    </div>
+
+                    <div class="legend-item">
+                        <span class="dot dot-black"></span>
+                        <div>
+                            <strong>จุดเฝ้าระวัง</strong>
+                            <small>พื้นที่ที่ควรติดตามและตรวจสอบ</small>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             RISK AREAS
+        ========================== -->
+        <section class="section section-gray" id="risk">
+
+            <div class="section-title">
+                <span>02 / RISK</span>
+
+                <h2>
+                    ⚠️ จุดเสี่ยงที่สำรวจ
+                </h2>
+
+                <p>
+                    ข้อมูลจากการสำรวจพื้นที่จริงภายในโรงเรียน
+                </p>
+            </div>
+
+
+            <div class="risk-grid">
+
+
+                <article
+    class="risk-card risk-high clickable-risk"
+    data-image="images/risk-agriculture.jpg"
+>
+                    <div class="risk-icon">🐍</div>
+
+                    <span class="risk-badge badge-red">
+                        ความเสี่ยงสูง
+                    </span>
+
+                    <h3>
+                        อาคารเกษตร
+                    </h3>
+
+                    <p>
+                        จากการสำรวจพบงูบริเวณอาคารเกษตร
+                        จึงควรเพิ่มความระมัดระวัง
+                        และแจ้งผู้รับผิดชอบเมื่อพบสัตว์
+                    </p>
+                </article>
+
+
+                <article
+    class="risk-card risk-medium clickable-risk"
+    data-image="images/risk-pond.jpg"
+>
+                    <div class="risk-icon">💧</div>
+
+                    <span class="risk-badge badge-yellow">
+                        ความเสี่ยงปานกลาง
+                    </span>
+
+                    <h3>
+                        สระน้ำข้างโรงอาหาร
+                    </h3>
+
+                    <p>
+                        มีความเสี่ยงต่อการตกน้ำ
+                        แต่จากการสำรวจพบว่าอยู่ในระดับไม่มาก
+                    </p>
+                </article>
+
+
+                <article
+    class="risk-card risk-medium clickable-risk"
+    data-image="images/risk-bus.jpg"
+>
+                    <div class="risk-icon">🚌</div>
+
+                    <span class="risk-badge badge-yellow">
+                        ความเสี่ยงปานกลาง
+                    </span>
+
+                    <h3>
+                        จุดรับ–ส่งนักเรียน
+                    </h3>
+
+                    <p>
+                        มีนักเรียนและยานพาหนะสัญจรจำนวนมาก
+                        ในช่วงเวลาเข้าและเลิกเรียน
+                    </p>
+                </article>
+
+
+              <article class="risk-card risk-watch clickable-risk">
+                    <div class="risk-icon">🚗</div>
+
+                    <span class="risk-badge badge-black">
+                        จุดเฝ้าระวัง
+                    </span>
+
+                    <h3>
+                        ทางเข้าโรงเรียน
+                    </h3>
+
+                    <p>
+                        มีรถออกจากโรงรถผ่านบริเวณทางเข้า
+                        ผู้เดินเท้าควรสังเกตรถก่อนเดินผ่าน
+                    </p>
+                </article>
+
+            </div>
+<!-- ===== จุดเสี่ยงที่ผ่านการอนุมัติ ===== -->
+
+<div class="approved-title">
+    <h3>📌 จุดเสี่ยงที่ได้รับการแจ้งเพิ่มเติม</h3>
+    <p>ข้อมูลที่ผ่านการตรวจสอบจากผู้ดูแลระบบ</p>
+</div>
+
+<div
+    id="approvedReportsContainer"
+    class="approved-reports-grid"
+>
+    <p>กำลังโหลดข้อมูล...</p>
+</div>
+        </section>
+
+
+        <!-- =========================
+             REPORT
+        ========================== -->
+        <section class="section" id="report">
+
+            <div class="section-title">
+                <span>03 / REPORT</span>
+
+                <h2>
+                    📢 แจ้งจุดเสี่ยง
+                </h2>
+
+                <p>
+                    ผู้ใช้งานสามารถแจ้งข้อมูลได้โดยไม่ต้องเข้าสู่ระบบ
+                </p>
+            </div>
+
+
+            <form id="riskForm" class="form-card">
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="reportName">
+                            ชื่อผู้แจ้ง
+                            <small>(ไม่บังคับ)</small>
+                        </label>
+
+                        <input
+                            type="text"
+                            id="reportName"
+                            placeholder="ไม่ระบุชื่อก็ได้"
+                        >
+                    </div>
+
+
+                    <div class="form-group">
+                        <label for="reportLocation">
+                            สถานที่
+                        </label>
+
+                        <input
+                            type="text"
+                            id="reportLocation"
+                            placeholder="เช่น อาคารเกษตร"
+                            required
+                        >
+                    </div>
+
+
+                    <div class="form-group">
+                        <label for="reportType">
+                            ประเภทความเสี่ยง
+                        </label>
+
+                        <select id="reportType" required>
+                            <option value="">เลือกประเภท</option>
+                            <option value="สัตว์">🐍 สัตว์</option>
+                            <option value="น้ำ">💧 น้ำ</option>
+                            <option value="การจราจร">🚗 การจราจร</option>
+                            <option value="อาคาร">🏢 อาคาร / สถานที่</option>
+                            <option value="อื่นๆ">⚠️ อื่น ๆ</option>
+                        </select>
+                    </div>
+
+
+                    <div class="form-group">
+                        <label for="reportLevel">
+                            ระดับความเสี่ยง
+                        </label>
+
+                        <select id="reportLevel" required>
+                            <option value="">เลือกระดับ</option>
+                            <option value="ต่ำ">🟢 ต่ำ</option>
+                            <option value="ปานกลาง">🟡 ปานกลาง</option>
+                            <option value="สูง">🔴 สูง</option>
+                            <option value="เฝ้าระวัง">⚫ จุดเฝ้าระวัง</option>
+                        </select>
+                    </div>
+
+                </div>
+
+
+                <div class="form-group">
+                    <label for="reportDetails">
+                        รายละเอียด
+                    </label>
+
+                    <textarea
+                        id="reportDetails"
+                        rows="5"
+                        placeholder="อธิบายสิ่งที่พบ..."
+                        required
+                    ></textarea>
+                </div>
+
+
+                <div class="form-group">
+                    <label for="reportImage">
+                        รูปภาพ
+                        <small>(ไม่บังคับ)</small>
+                    </label>
+
+                    <input
+                        type="file"
+                        id="reportImage"
+                        accept="image/*"
+                    >
+                </div>
+
+
+                <button type="submit" class="submit-btn">
+                    📢 ส่งแจ้งจุดเสี่ยง
+                </button>
+
+
+                <div id="reportMessage" class="success-message"></div>
+
+            </form>
+
+        </section>
+
+
+        <!-- =========================
+             SURVEY
+        ========================== -->
+        <section class="section section-gray" id="survey">
+
+            <div class="section-title">
+                <span>04 / SURVEY</span>
+
+                <h2>
+                    📋 แบบประเมินความพึงพอใจ
+                </h2>
+
+                <p>
+                    โปรดให้คะแนนเว็บไซต์เพื่อช่วยพัฒนาระบบ
+                </p>
+            </div>
+
+
+            <form id="surveyForm" class="form-card">
+
+                <div class="form-group">
+
+                    <label for="visitorType">
+                        สถานะผู้ตอบ
+                    </label>
+
+                    <select id="visitorType" required>
+                        <option value="">เลือกสถานะ</option>
+                        <option value="นักเรียน">นักเรียน</option>
+                        <option value="ครู">ครู</option>
+                        <option value="บุคลากร">บุคลากร</option>
+                        <option value="ผู้ปกครอง">ผู้ปกครอง</option>
+                        <option value="อื่นๆ">อื่น ๆ</option>
+                    </select>
+
+                </div>
+
+
+                <div class="survey-question">
+                    <p>1. เว็บไซต์มีความสวยงามและน่าสนใจ</p>
+                    <div class="rating">
+                        <label><input type="radio" name="q1" value="1" required>1</label>
+                        <label><input type="radio" name="q1" value="2">2</label>
+                        <label><input type="radio" name="q1" value="3">3</label>
+                        <label><input type="radio" name="q1" value="4">4</label>
+                        <label><input type="radio" name="q1" value="5">5</label>
+                    </div>
+                </div>
+
+
+                <div class="survey-question">
+                    <p>2. เว็บไซต์ใช้งานง่ายและสะดวก</p>
+                    <div class="rating">
+                        <label><input type="radio" name="q2" value="1" required>1</label>
+                        <label><input type="radio" name="q2" value="2">2</label>
+                        <label><input type="radio" name="q2" value="3">3</label>
+                        <label><input type="radio" name="q2" value="4">4</label>
+                        <label><input type="radio" name="q2" value="5">5</label>
+                    </div>
+                </div>
+
+
+                <div class="survey-question">
+                    <p>3. ข้อมูลจุดเสี่ยงมีความชัดเจน</p>
+                    <div class="rating">
+                        <label><input type="radio" name="q3" value="1" required>1</label>
+                        <label><input type="radio" name="q3" value="2">2</label>
+                        <label><input type="radio" name="q3" value="3">3</label>
+                        <label><input type="radio" name="q3" value="4">4</label>
+                        <label><input type="radio" name="q3" value="5">5</label>
+                    </div>
+                </div>
+
+
+                <div class="survey-question">
+                    <p>4. แผนที่ช่วยให้เข้าใจตำแหน่งจุดเสี่ยง</p>
+                    <div class="rating">
+                        <label><input type="radio" name="q4" value="1" required>1</label>
+                        <label><input type="radio" name="q4" value="2">2</label>
+                        <label><input type="radio" name="q4" value="3">3</label>
+                        <label><input type="radio" name="q4" value="4">4</label>
+                        <label><input type="radio" name="q4" value="5">5</label>
+                    </div>
+                </div>
+
+
+                <div class="survey-question">
+                    <p>5. เว็บไซต์มีประโยชน์ต่อความปลอดภัยในโรงเรียน</p>
+                    <div class="rating">
+                        <label><input type="radio" name="q5" value="1" required>1</label>
+                        <label><input type="radio" name="q5" value="2">2</label>
+                        <label><input type="radio" name="q5" value="3">3</label>
+                        <label><input type="radio" name="q5" value="4">4</label>
+                        <label><input type="radio" name="q5" value="5">5</label>
+                    </div>
+                </div>
+
+
+                <div class="form-group">
+                    <label for="suggestion">
+                        ข้อเสนอแนะเพิ่มเติม
+                    </label>
+
+                    <textarea
+                        id="suggestion"
+                        rows="4"
+                        placeholder="แสดงความคิดเห็นเพิ่มเติม..."
+                    ></textarea>
+                </div>
+
+
+                <button type="submit" class="submit-btn">
+                    📋 ส่งแบบประเมิน
+                </button>
+
+
+                <div id="surveyMessage" class="success-message"></div>
+
+            </form>
+
+        </section>
+
+
+        <!-- =========================
+             TEAM
+        ========================== -->
+        <section class="section" id="team">
+
+            <div class="section-title">
+                <span>05 / TEAM</span>
+
+                <h2>
+                    👥 คณะผู้จัดทำ
+                </h2>
+
+                <p>
+                    ผู้จัดทำโครงงาน CWK RiskMap
+                </p>
+            </div>
+
+
+            <div class="team-grid">
+
+                <div class="member-card">
+                    <img src="images/thanakorn.jpg" alt="ธนากร กาลยืนยง">
+                    <h3>ธนากร กาลยืนยง</h3>
+                    <p>ผู้จัดทำ</p>
+                </div>
+
+                <div class="member-card">
+                    <img src="images/sirawit.jpg" alt="สิรวิญช์ บุญครอง">
+                    <h3>สิรวิญช์ บุญครอง</h3>
+                    <p>ผู้จัดทำ</p>
+                </div>
+
+                <div class="member-card">
+                    <img src="images/yanawut.jpg" alt="ญาณวุฒิ จุมป๋า">
+                    <h3>ญาณวุฒิ จุมป๋า</h3>
+                    <p>ผู้จัดทำ</p>
+                </div>
+
+                <div class="member-card">
+                    <img src="images/supaporn.jpg" alt="สุภาพร อ่อนแก้ว">
+                    <h3>สุภาพร อ่อนแก้ว</h3>
+                    <p>ผู้จัดทำ</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             ADVISOR
+        ========================== -->
+       <section class="advisor">
+
+    <span>PROJECT ADVISOR</span>
+
+    <h2>👩‍🏫 อาจารย์ที่ปรึกษา</h2>
+
+    <div class="advisor-grid">
+
+        <div class="advisor-card">
+            <img
+                src="images/advisor1.jpeg"
+                alt="คุณครู ชินโชติ บุญสิงมา"
+            >
+
+            <h3>คุณครู ชินโชติ บุญสิงมา</h3>
+            <p>อาจารย์ที่ปรึกษา</p>
+        </div>
+
+
+        <div class="advisor-card">
+            <img
+                src="images/advisor2.jpeg"
+                alt="คุณครู ยุพิน พรหมพิทักษ์"
+            >
+
+            <h3>คุณครู ยุพิน พรหมพิทักษ์</h3>
+            <p>อาจารย์ที่ปรึกษา</p>
+        </div>
+
+    </div>
+
+</section>
+
+        <!-- =========================
+             CONTACT
+        ========================== -->
+        <section class="section section-gray" id="contact">
+
+            <div class="section-title">
+                <span>06 / CONTACT</span>
+
+                <h2>
+                    📞 ช่องทางติดต่อ
+                </h2>
+
+                <p>
+                    ช่องทางสำหรับแจ้งข้อมูลหรือข้อเสนอแนะเพิ่มเติม
+                </p>
+            </div>
+
+
+            <div class="contact-grid">
+
+                <div class="contact-card">
+                    <div>🏫</div>
+                    <h3>โรงเรียน</h3>
+                    <p>โรงเรียนจุนวิทยาคม</p>
+                </div>
+
+                <div class="contact-card">
+                    <div>📢</div>
+                    <h3>แจ้งจุดเสี่ยง</h3>
+                    <p>ใช้แบบฟอร์มแจ้งจุดเสี่ยงด้านบนได้ทันที</p>
+                </div>
+
+                <div class="contact-card">
+                    <div>💬</div>
+                    <h3>ข้อเสนอแนะ</h3>
+                    <p>ส่งความคิดเห็นผ่านแบบประเมินเว็บไซต์</p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+    <footer>
+
+        <img src="images/logo.jpg" alt="โลโก้โรงเรียน">
+
+        <div>
+            <h3>CWK RiskMap</h3>
+
+            <p>
+                ระบบแผนที่จุดเสี่ยง โรงเรียนจุนวิทยาคม
+            </p>
+
+            <small>
+                © 2026 CWK RiskMap
+            </small>
+        </div>
+
+    </footer>
+
+    <!-- ===== กล่องดูรายละเอียดจุดเสี่ยง ===== -->
+
+<div id="riskModal" class="risk-modal">
+
+    <div class="risk-modal-box">
+
+        <button id="closeRiskModal" class="risk-modal-close">
+            ✕
+        </button>
+
+        <img id="riskModalImage" src="" alt="รูปจุดเสี่ยง">
+
+        <h2 id="riskModalTitle"></h2>
+
+        <p id="riskModalDetails"></p>
+
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="script.js"></script>
+
+
+</body>
+</html>
